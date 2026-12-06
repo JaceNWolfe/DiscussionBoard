@@ -36,3 +36,6 @@ Thumbs.db
 **/coverage.cobertura.xml
 **/*.coverage
 **/*.coveragexml
+
+# Docker environment variables and credentials
+.env

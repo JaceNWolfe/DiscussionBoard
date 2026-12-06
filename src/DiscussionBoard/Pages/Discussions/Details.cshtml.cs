@@ -11,6 +11,11 @@ using Microsoft.EntityFrameworkCore;
 
 namespace DiscussionBoard.Pages.Discussions;
 
+/// <summary>
+/// Handles displaying a discussion and its posts.
+/// Also allows signed-in users to reply to discussions
+/// and checks whether the current user can edit the thread.
+/// </summary>
 public class Details : PageModel
 {
     private readonly ApplicationDbContext _context;
@@ -18,6 +23,7 @@ public class Details : PageModel
     private readonly PostService _postService;
     private readonly IApplicationAuthorizationService _authorizationService;
 
+    // Provides access to the database, discussion services, and authorization checks.
     public Details(
         ApplicationDbContext context,
         DiscussionThreadService threadService,
@@ -30,15 +36,23 @@ public class Details : PageModel
         _authorizationService = authorizationService;
     }
 
+    // Controls whether the Edit Discussion button is displayed.
     public bool CanEditThread { get; private set; }
 
+    // Stores the discussion currently being displayed.
     public DiscussionThread? Thread { get; private set; }
 
+    // Holds the posts arranged into their reply hierarchy.
     public List<PostTreeBuilder.Node> RootPosts { get; private set; } = new();
 
+    // Holds the information submitted when a user replies.
     [BindProperty]
     public ReplyInput Input { get; set; } = new();
 
+    /// <summary>
+    /// Holds and validates the content of a reply.
+    /// Also tracks the post being replied to, if applicable.
+    /// </summary>
     public class ReplyInput
     {
         [Required]
@@ -48,6 +62,7 @@ public class Details : PageModel
         public int? ParentPostId { get; set; }
     }
 
+    // Loads the discussion before displaying the page.
     public async Task<IActionResult> OnGetAsync(int threadId)
     {
         if (!await LoadDiscussionAsync(threadId))
@@ -56,6 +71,7 @@ public class Details : PageModel
         return Page();
     }
 
+    // Validates and saves a reply to the discussion.
     public async Task<IActionResult> OnPostReplyAsync(int threadId)
     {
         if (User.Identity?.IsAuthenticated != true)
@@ -84,6 +100,7 @@ public class Details : PageModel
             }
         }
 
+        // Gets the ID of the signed-in user writing the reply.
         string? userId =
             User.FindFirstValue(ClaimTypes.NameIdentifier);
 
@@ -118,6 +135,7 @@ public class Details : PageModel
             new { threadId });
     }
 
+    // Loads the discussion, checks edit permissions, and builds the post hierarchy.
     private async Task<bool> LoadDiscussionAsync(int threadId)
     {
         Thread = await _threadService.GetAsync(threadId);
@@ -129,7 +147,7 @@ public class Details : PageModel
 
         var posts = await _postService.GetForThreadAsync(threadId);
 
-        // Build the hierarchy using the instructor-provided class.
+        // Uses the provided builder to organize posts and their replies.
         RootPosts = PostTreeBuilder.Build(posts);
 
         return true;
