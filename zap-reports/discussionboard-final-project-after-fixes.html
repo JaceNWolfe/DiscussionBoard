@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZAP by Checkmarx Scanning Report</title>
+<link
+	href="discussionboard-final-project-after-fixes/normalize/normalize.css" rel="stylesheet">
+<link
+	href="discussionboard-final-project-after-fixes/themes/original/main.css" rel="stylesheet">
+<link
+	href="discussionboard-final-project-after-fixes/themes/original/colors.css" rel="stylesheet">
+</head>
+<body>
+	<header>
+		<h1>ZAP by Checkmarx Scanning Report</h1>
+		<p>
+			<span>Generated with</span> <a href="https://zaproxy.org"><img
+				src="discussionboard-final-project-after-fixes/zap32x32.png" alt="The ZAP logo" class="zap-logo">ZAP</a>
+			<span>on Tue 8 Dec 2026, at 19:05:03</span>
+		</p>
+		<p>ZAP Version: 2.17.1</p>
+		<p>
+			ZAP by <a href="https://checkmarx.com/">Checkmarx</a>
+		</p>
+	</header>
+
+	<main>
+
+		<section id="contents" class="contents">
+			<h2>Contents</h2>
+			<nav>
+				<ol>
+					<li><a
+						href="#about-this-report">About This Report</a>
+						<ol>
+							
+							<li><a
+								href="#report-parameters">Report Parameters</a></li>
+						</ol></li>
+					<data-th-block>
+					<li><a
+						href="#summaries">Summaries</a>
+						<ol>
+							<li><a
+								href="#risk-confidence-counts">Alert Counts by Risk and Confidence</a></li>
+							<li><a
+								href="#site-risk-counts">Alert Counts by Site and Risk</a></li>
+							<li><a
+								href="#alert-type-counts">Alert Counts by Alert Type</a></li>
+							<li><a
+								href="#insights">Insights</a></li>
+						</ol></li>
+					<li><a
+						href="#alerts">Alerts</a>
+						<ol>
+							
+							 
+							 
+							 
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-0-confidence-3"><span>Risk</span>=<span
+									class="risk-level">Informational</span>, <span>Confidence</span>=<span
+									class="confidence-level">High</span> <span>(1)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-0-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Informational</span>, <span>Confidence</span>=<span
+									class="confidence-level">Medium</span> <span>(1)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-0-confidence-1"><span>Risk</span>=<span
+									class="risk-level">Informational</span>, <span>Confidence</span>=<span
+									class="confidence-level">Low</span> <span>(1)</span></a></li>
+							  
+						</ol></li>
+					<li><a
+						href="#appendix">Appendix</a>
+						<ol>
+							<li><a
+								href="#alert-types">Alert Types</a></li>
+						</ol></li>
+					</data-th-block>
+				</ol>
+			</nav>
+		</section>
+
+		<section
+			id="about-this-report" class="about-this-report">
+			<h2>About This Report</h2>
+
+			
+
+			<section
+				id="report-parameters">
+				<h3>Report Parameters</h3>
+				<div class="report-parameters--container">
+					<h4>Contexts</h4>
+					
+					
+					<p>No contexts were selected, so all contexts were included by default.</p>
+					  
+
+					<h4>Sites</h4>
+					
+					<p>The following sites were included:</p>
+					<ul class="sites-list">
+						<li><span class="site">http://nginx</span></li>
+					</ul>
+					
+					<p>(If no sites were selected, all sites were included by default.)</p>
+					<p>An included site must also be within one of the included contexts for its data to be included in the report.</p>
+
+					<h4>Risk levels</h4>
+					<p>
+						<span>Included</span>:
+						 
+						<span class="included-risk-codes"><span class="risk-level">High</span>, <span class="risk-level">Medium</span>, <span class="risk-level">Low</span>, <span class="risk-level">Informational</span></span>
+					</p>
+					<p>
+						<span>Excluded</span>:
+						 <span>None</span>
+						
+					</p>
+
+					<h4>Confidence levels</h4>
+					<p>
+						<span>Included</span>:
+						
+						
+						<span class="included-confidence-codes"><span class="confidence-level">User Confirmed</span>, <span class="confidence-level">High</span>, <span class="confidence-level">Medium</span>, <span class="confidence-level">Low</span></span>
+					</p>
+					<p>
+						<span>Excluded</span>:
+						
+						
+						<span class="included-confidence-codes"> <span class="confidence-level">User Confirmed</span>, <span class="confidence-level">High</span>, <span class="confidence-level">Medium</span>, <span class="confidence-level">Low</span>, <span class="confidence-level">False Positive</span></span>
+					</p>
+				</div>
+			</section>
+		</section>
+
+		
+		<section>
+			
+		</section>
+		
+		<section id="summaries" class="summaries">
+			<h2>Summaries</h2>
+
+			<section
+				id="risk-confidence-counts">
+				<h3>Alert Counts by Risk and Confidence</h3>
+				<table class="risk-confidence-counts-table">
+					<caption>
+						<p>This table shows the number of alerts for each level of risk and confidence included in the report.</p>
+						<p>(The percentages in brackets represent the count as a percentage of the total number of alerts included in the report, rounded to one decimal place.)</p>
+					</caption>
+					<colgroup>
+						<col>
+						<col>
+					</colgroup>
+					<colgroup>
+						<col
+							style="width: 14.0%"><col
+							style="width: 14.0%"><col
+							style="width: 14.0%"><col
+							style="width: 14.0%">
+						<col style="width: 14.0%">
+					</colgroup>
+					<thead>
+						<tr>
+							<td colspan="2" rowspan="2"></td>
+							<th scope="colgroup"
+								colspan="5">Confidence</th>
+						</tr>
+						<tr>
+							<th scope="col">User Confirmed</th>
+							<th scope="col">High</th>
+							<th scope="col">Medium</th>
+							<th scope="col">Low</th>
+							<th scope="col">Total</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="rowgroup"
+								rowspan="5">Risk</th>
+							<th scope="row">High</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span class="additional-info-percentages">(0.0%)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Medium</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span class="additional-info-percentages">(0.0%)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Low</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span class="additional-info-percentages">(0.0%)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Informational</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(33.3%)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(33.3%)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(33.3%)</span></td>
+							<td><span>3</span><br> <span class="additional-info-percentages">(100.0%)</span></td>
+						</tr>
+						<tr>
+							<th scope="row">Total</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(33.3%)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(33.3%)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(33.3%)</span></td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(100%)</span></td>
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section
+				id="site-risk-counts">
+				<h3>Alert Counts by Site and Risk</h3>
+				<table class="site-risk-counts-table">
+					<caption>
+						<p>This table shows, for each site for which one or more alerts were raised, the number of alerts raised at each risk level.</p>
+						<p>Alerts with a confidence level of &quot;False Positive&quot; have been excluded from these counts.</p>
+						<p>(The numbers in brackets are the number of alerts raised for the site at or above that risk level.)</p>
+					</caption>
+					<colgroup>
+						<col>
+						<col>
+					</colgroup>
+					<colgroup>
+						<col
+							style="width: 16.25%"><col
+							style="width: 16.25%"><col
+							style="width: 16.25%"><col
+							style="width: 16.25%">
+					</colgroup>
+					<thead>
+						<tr>
+							<td colspan="2" rowspan="2"></td>
+							<th scope="colgroup" colspan="4">Risk</th>
+						</tr>
+						<tr>
+							<th scope="col">
+								<span>High</span><br>  <span
+									class="additional-info-percentages">(= High)</span>  
+							</th>
+							<th scope="col">
+								<span>Medium</span><br>   <span
+									class="additional-info-percentages">(&gt;= Medium)</span> 
+							</th>
+							<th scope="col">
+								<span>Low</span><br>   <span
+									class="additional-info-percentages">(&gt;= Low)</span> 
+							</th>
+							<th scope="col">
+								<span>Informational</span><br>   <span
+									class="additional-info-percentages">(&gt;= Informational)</span> 
+							</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="rowgroup"
+								rowspan="1">Site</th>
+							<th scope="row">http://nginx</th>
+							
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0)</span></td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(3)</span></td>
+							
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section
+				id="alert-type-counts">
+				<h3>Alert Counts by Alert Type</h3>
+				<table class="alert-type-counts-table">
+					<caption>
+						<p>This table shows the number of alerts of each alert type, together with the alert type&#39;s risk level.</p>
+						<p>(The percentages in brackets represent each count as a percentage, rounded to one decimal place, of the total number of alerts included in this report.)</p>
+					</caption>
+					<thead>
+						<tr>
+							<th scope="col">Alert type</th>
+							<th scope="col">Risk</th>
+							<th scope="col">Count</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-0">Authentication Request Identified</a></th>
+							<td class="risk-level">Informational</td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(66.7%)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-1">Session Management Response Identified</a></th>
+							<td class="risk-level">Informational</td>
+							<td><span>4</span><br> <span
+								class="additional-info-percentages">(133.3%)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-2">User Controllable HTML Element Attribute (Potential XSS)</a></th>
+							<td class="risk-level">Informational</td>
+							<td><span>11</span><br> <span
+								class="additional-info-percentages">(366.7%)</span></td>
+						</tr>
+					</tbody>
+					<tfoot>
+						<tr>
+							<th scope="row">Total</th>
+							<td></td>
+							<td>3</td>
+						</tr>
+					</tfoot>
+				</table>
+			</section>
+			
+			<section
+				id="insights">
+				<h3 class="left-header">Insights</h3>
+				
+				<table class="insights-table">
+						<caption>
+						<p>This table shows information that is likely to be very relevant to you, but which is not related to vulnerabilities, or potentially even related to the application in question.</p>
+					</caption>
+					<thead>
+					<tr>
+						<th scope="col">Level</th>
+						<th scope="col">Reason</th>
+						<th scope="col">Site</th>
+						<th scope="col">Description</th>
+						<th scope="col">Statistic</th>
+					</tr>
+					</thead>
+					<tbody>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://nginx</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 2xx</div>
+						</td>
+						<td align="center">
+							<div>66 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://nginx</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 3xx</div>
+						</td>
+						<td align="center">
+							<div>1 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Exceeded Low</div>
+						</td>
+						<td>
+							<div>http://nginx</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 4xx</div>
+						</td>
+						<td align="center">
+							<div>32 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://nginx</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type image/svg+xml</div>
+						</td>
+						<td align="center">
+							<div>16 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://nginx</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type text/css</div>
+						</td>
+						<td align="center">
+							<div>9 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://nginx</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type text/html</div>
+						</td>
+						<td align="center">
+							<div>38 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://nginx</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type text/javascript</div>
+						</td>
+						<td align="center">
+							<div>16 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://nginx</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with method GET</div>
+						</td>
+						<td align="center">
+							<div>80 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://nginx</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with method POST</div>
+						</td>
+						<td align="center">
+							<div>19 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://nginx</div>
+						</td>
+						<td>
+							<div>Count of total endpoints</div>
+						</td>
+						<td align="center">
+							<div>31   </div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://nginx</div>
+						</td>
+						<td>
+							<div>Percentage of slow responses</div>
+						</td>
+						<td align="center">
+							<div>11 %</div>
+						</td>
+						</tr>
+					
+					</tbody>
+				</table>
+			</section>
+		</section>
+
+		<section id="alerts" class="alerts">
+			<h2>Alerts</h2>
+			<ol>
+				
+				 
+				 
+				 
+				 
+				
+				
+				<li id="alerts--risk-0-confidence-3">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Informational</span>, <span>Confidence</span>=<span
+							class="confidence-level">High</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://nginx</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-0">Authentication Request Identified</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">POST http://nginx/Identity/Account/Login?ReturnUrl=%2FForums</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The given request has been identified as an authentication request. The &#39;Other Info&#39; field contains a set of key=value lines which identify any relevant fields. If the request is in a context which has an Authentication Method set to &quot;Auto-Detect&quot; then this rule will change the authentication to match the request identified.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>userParam=Input.Email</p>
+
+<p>userValue=foo-bar@example.com</p>
+
+<p>passwordParam=Input.Password</p>
+
+<p>referer=http://nginx/Identity/Account/Login?ReturnUrl=%2FForums</p>
+
+<p>csrfToken=__RequestVerificationToken</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (591 bytes)</summary>
+				
+				<pre><code>POST http://nginx/Identity/Account/Login?ReturnUrl=%2FForums HTTP/1.1
+host: nginx
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+content-type: application/x-www-form-urlencoded
+referer: http://nginx/Identity/Account/Login?ReturnUrl=%2FForums
+content-length: 257
+Cookie: .AspNetCore.Antiforgery.VyLW6ORzMgk=CfDJ8AANaIyEeNJIooCO-xlyW8gaZmnltU5OjsJiEYvANH4u3yI4vPN6wb1huPxknxhHpe5UQ2YDqzjX_5H2vad3Hy0CDxHKRBvDx7bNZaM9biFGtc5d7-oK-4lEUW_b-zqRN0vC5X3vP57Hs76IsGgJkNA
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (257 bytes)</summary>
+				
+				<pre><code>Input.Email=foo-bar%40example.com&amp;Input.Password=[REDACTED]&amp;Input.RememberMe=true&amp;__RequestVerificationToken=[REDACTED]</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (445 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 400 Bad Request
+Server: nginx
+Date: Tue, 08 Dec 2026 19:03:16 GMT
+Content-Length: 0
+Connection: keep-alive
+Content-Security-Policy: default-src &#39;self&#39;; script-src &#39;self&#39; &#39;nonce-zIjPe6kc2bckCiQEi7pFLQ==&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; font-src &#39;self&#39; data:; connect-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;; frame-ancestors &#39;self&#39;
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>Input.Email</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>Input.Password</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>This is an informational alert rather than a vulnerability and so there is nothing to fix.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-0-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Informational</span>, <span>Confidence</span>=<span
+							class="confidence-level">Medium</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://nginx</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-1">Session Management Response Identified</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://nginx/Identity/Account/Register</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The given response has been identified as containing a session management token. The &#39;Other Info&#39; field contains a set of header tokens that can be used in the Header Based Session Management Method. If the request is in a context which has a Session Management Method set to &quot;Auto-Detect&quot; then this rule will change the session management to use the tokens identified.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>cookie:.AspNetCore.Antiforgery.VyLW6ORzMgk</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (259 bytes)</summary>
+				
+				<pre><code>GET http://nginx/Identity/Account/Register HTTP/1.1
+host: nginx
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+referer: http://nginx
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (773 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Server: nginx
+Date: Tue, 08 Dec 2026 19:03:16 GMT
+Content-Type: text/html; charset=utf-8
+Connection: keep-alive
+Cache-Control: no-cache, no-store
+Pragma: no-cache
+Set-Cookie: [REDACTED]
+Content-Security-Policy: default-src &#39;self&#39;; script-src &#39;self&#39; &#39;nonce-goPdtxI2YSAvJ6mGrc2L9A==&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; font-src &#39;self&#39; data:; connect-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;; frame-ancestors &#39;self&#39;
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+content-length: 17244
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (17244 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;utf-8&quot;/&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;/&gt;
+    &lt;title&gt;Register - DiscussionBoard&lt;/title&gt;
+    &lt;script nonce=&quot;goPdtxI2YSAvJ6mGrc2L9A==&quot; type=&quot;importmap&quot;&gt;{
+  &quot;imports&quot;: {
+    &quot;./js/site.js&quot;: &quot;./js/site.xtxxf3hu2r.js&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.bundle.js&quot;: &quot;./lib/bootstrap/dist/js/bootstrap.bundle.4094rpi4f9.js&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.bundle.min.js&quot;: &quot;./lib/bootstrap/dist/js/bootstrap.bundle.min.hd3gran6i8.js&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.esm.js&quot;: &quot;./lib/bootstrap/dist/js/bootstrap.esm.ltid2c489k.js&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.esm.min.js&quot;: &quot;./lib/bootstrap/dist/js/bootstrap.esm.min.8vyfqsqgz1.js&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.min.js&quot;: &quot;./lib/bootstrap/dist/js/bootstrap.min.4d85u1mtcx.js&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.js&quot;: &quot;./lib/bootstrap/dist/js/bootstrap.u9q1upor1n.js&quot;,
+    &quot;./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js&quot;: &quot;./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.03hjc8e09r.js&quot;,
+    &quot;./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js&quot;: &quot;./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.48y08845bh.js&quot;,
+    &quot;./lib/jquery-validation/dist/additional-methods.js&quot;: &quot;./lib/jquery-validation/dist/additional-methods.83jwlth58m.js&quot;,
+    &quot;./lib/jquery-validation/dist/additional-methods.min.js&quot;: &quot;./lib/jquery-validation/dist/additional-methods.min.mrlpezrjn3.js&quot;,
+    &quot;./lib/jquery-validation/dist/jquery.validate.min.js&quot;: &quot;./lib/jquery-validation/dist/jquery.validate.min.gk0pw8i4co.js&quot;,
+    &quot;./lib/jquery-validation/dist/jquery.validate.js&quot;: &quot;./lib/jquery-validation/dist/jquery.validate.worgj0nhwm.js&quot;,
+    &quot;./lib/jquery/dist/jquery.js&quot;: &quot;./lib/jquery/dist/jquery.d6nrnj6jjx.js&quot;,
+    &quot;./lib/jquery/dist/jquery.min.js&quot;: &quot;./lib/jquery/dist/jquery.min.m9qm4tazc0.js&quot;,
+    &quot;./lib/jquery/dist/jquery.slim.js&quot;: &quot;./lib/jquery/dist/jquery.slim.jjsuc0puko.js&quot;,
+    &quot;./lib/jquery/dist/jquery.slim.min.js&quot;: &quot;./lib/jquery/dist/jquery.slim.min.9vr69e8ynj.js&quot;
+  },
+  &quot;integrity&quot;: {
+    &quot;./Identity/js/site.js&quot;: &quot;sha256-hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo=&quot;,
+    &quot;./Identity/lib/bootstrap/dist/js/bootstrap.bundle.js&quot;: &quot;sha256-mkoRoV24jV+rCPWcHDR5awPx8VuzzJKN0ibhxZ9/WaM=&quot;,
+    &quot;./Identity/lib/bootstrap/dist/js/bootstrap.bundle.min.js&quot;: &quot;sha256-CDOy6cOibCWEdsRiZuaHf8dSGGJRYuBGC+mjoJimHGw=&quot;,
+    &quot;./Identity/lib/bootstrap/dist/js/bootstrap.esm.js&quot;: &quot;sha256-exiXZNJDwucXfuje3CbXPbuS6+Ery3z9sP+pgmvh8nA=&quot;,
+    &quot;./Identity/lib/bootstrap/dist/js/bootstrap.esm.min.js&quot;: &quot;sha256-QZdFT1ZNdly4rmgUBtXmXFS9BU1FTa+sPe6h794sFRQ=&quot;,
+    &quot;./Identity/lib/bootstrap/dist/js/bootstrap.js&quot;: &quot;sha256-+UW802wgVfnjaSbdwyHLlU7AVplb0WToOlvN1CnzIac=&quot;,
+    &quot;./Identity/lib/bootstrap/dist/js/bootstrap.min.js&quot;: &quot;sha256-3gQJhtmj7YnV1fmtbVcnAV6eI4ws0Tr48bVZCThtCGQ=&quot;,
+    &quot;./Identity/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js&quot;: &quot;sha256-wJQaJ0XynBE2fq6CexXXhxKu7fstVmQc7V2MHNTo+WQ=&quot;,
+    &quot;./Identity/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js&quot;: &quot;sha256-YJa7W8EiQdQpkk93iGEjjnLSUWRpRJbSfzfURh1kxz4=&quot;,
+    &quot;./Identity/lib/jquery-validation/dist/additional-methods.js&quot;: &quot;sha256-XL6yOf4sfG2g15W8aB744T4ClbiDG4IMGl2mi0tbzu0=&quot;,
+    &quot;./Identity/lib/jquery-validation/dist/additional-methods.min.js&quot;: &quot;sha256-jhvKRxZo6eW/PyCe+4rjBLzqesJlE8rnyQGEjk8l2k8=&quot;,
+    &quot;./Identity/lib/jquery-validation/dist/jquery.validate.js&quot;: &quot;sha256-kRL82372ur5YrVTjFWp9muao9yeU8AoLiJxSb5ekmHg=&quot;,
+    &quot;./Identity/lib/jquery-validation/dist/jquery.validate.min.js&quot;: &quot;sha256-umbTaFxP31Fv6O1itpLS/3+v5fOAWDLOUzlmvOGaKV4=&quot;,
+    &quot;./Identity/lib/jquery/dist/jquery.js&quot;: &quot;sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=&quot;,
+    &quot;./Identity/lib/jquery/dist/jquery.min.js&quot;: &quot;sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=&quot;,
+    &quot;./Identity/lib/jquery/dist/jquery.slim.js&quot;: &quot;sha256-UgvvN8vBkgO0luPSUl2s8TIlOSYRoGFAX4jlCIm9Adc=&quot;,
+    &quot;./Identity/lib/jquery/dist/jquery.slim.min.js&quot;: &quot;sha256-kmHvs0B+OpCW5GVHUNjv9rOmY0IvSIRcf7zGUDTDQM8=&quot;,
+    &quot;./js/site.js&quot;: &quot;sha256-hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo=&quot;,
+    &quot;./js/site.xtxxf3hu2r.js&quot;: &quot;sha256-hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.bundle.4094rpi4f9.js&quot;: &quot;sha256-bNojyBU9M3Cv/K4YqdKkq4xeaAkchkkS7HXP7554z9Y=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.bundle.js&quot;: &quot;sha256-bNojyBU9M3Cv/K4YqdKkq4xeaAkchkkS7HXP7554z9Y=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.bundle.min.hd3gran6i8.js&quot;: &quot;sha256-6zfk2L8R3wCgRbZzpkEi7UYC2bc6fYGIgFfNeqyOWnQ=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.bundle.min.js&quot;: &quot;sha256-6zfk2L8R3wCgRbZzpkEi7UYC2bc6fYGIgFfNeqyOWnQ=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.esm.js&quot;: &quot;sha256-idJzCWndWIhl4ZZvXbuLRTe5wquRfykXbEiDpO7ZsFk=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.esm.ltid2c489k.js&quot;: &quot;sha256-idJzCWndWIhl4ZZvXbuLRTe5wquRfykXbEiDpO7ZsFk=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.esm.min.8vyfqsqgz1.js&quot;: &quot;sha256-REjSeieVKd00nAKwd6dv7MMhuVKvKctPmLI4iDRs/cc=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.esm.min.js&quot;: &quot;sha256-REjSeieVKd00nAKwd6dv7MMhuVKvKctPmLI4iDRs/cc=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.js&quot;: &quot;sha256-vqK8KwEVuWidx0Ddm5m5LyBriPDPl9TcjrKZQhkFSVA=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.min.4d85u1mtcx.js&quot;: &quot;sha256-aCTIqw9op0XQGYnNe1649V7fnihACD48OP3M8BP2xVM=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.min.js&quot;: &quot;sha256-aCTIqw9op0XQGYnNe1649V7fnihACD48OP3M8BP2xVM=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.u9q1upor1n.js&quot;: &quot;sha256-vqK8KwEVuWidx0Ddm5m5LyBriPDPl9TcjrKZQhkFSVA=&quot;,
+    &quot;./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.03hjc8e09r.js&quot;: &quot;sha256-xJbBMLGhYbXlPrrrddrSVmduyF6KEtbxEsYxw7hYZV4=&quot;,
+    &quot;./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js&quot;: &quot;sha256-xJbBMLGhYbXlPrrrddrSVmduyF6KEtbxEsYxw7hYZV4=&quot;,
+    &quot;./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.48y08845bh.js&quot;: &quot;sha256-RFWFWIIPsjB4DucR4jqwxTWw13ZmtI+s6tVR2LJmZXk=&quot;,
+    &quot;./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js&quot;: &quot;sha256-RFWFWIIPsjB4DucR4jqwxTWw13ZmtI+s6tVR2LJmZXk=&quot;,
+    &quot;./lib/jquery-validation/dist/additional-methods.83jwlth58m.js&quot;: &quot;sha256-XL6yOf4sfG2g15W8aB744T4ClbiDG4IMGl2mi0tbzu0=&quot;,
+    &quot;./lib/jquery-validation/dist/additional-methods.js&quot;: &quot;sha256-XL6yOf4sfG2g15W8aB744T4ClbiDG4IMGl2mi0tbzu0=&quot;,
+    &quot;./lib/jquery-validation/dist/additional-methods.min.js&quot;: &quot;sha256-jhvKRxZo6eW/PyCe+4rjBLzqesJlE8rnyQGEjk8l2k8=&quot;,
+    &quot;./lib/jquery-validation/dist/additional-methods.min.mrlpezrjn3.js&quot;: &quot;sha256-jhvKRxZo6eW/PyCe+4rjBLzqesJlE8rnyQGEjk8l2k8=&quot;,
+    &quot;./lib/jquery-validation/dist/jquery.validate.js&quot;: &quot;sha256-0GxoUp3otVLneA5AAK6d6uUs64GFYYMOJ8VrHPs4xKA=&quot;,
+    &quot;./lib/jquery-validation/dist/jquery.validate.min.gk0pw8i4co.js&quot;: &quot;sha256-4NCwFlQ/wYiXS/TiueaKHFZND6AibX0E5NEBx9i3ar0=&quot;,
+    &quot;./lib/jquery-validation/dist/jquery.validate.min.js&quot;: &quot;sha256-4NCwFlQ/wYiXS/TiueaKHFZND6AibX0E5NEBx9i3ar0=&quot;,
+    &quot;./lib/jquery-validation/dist/jquery.validate.worgj0nhwm.js&quot;: &quot;sha256-0GxoUp3otVLneA5AAK6d6uUs64GFYYMOJ8VrHPs4xKA=&quot;,
+    &quot;./lib/jquery/dist/jquery.d6nrnj6jjx.js&quot;: &quot;sha256-6440qEDaqjKqrIVfk4x21neDBVsbef6XUR5dUCKBv/E=&quot;,
+    &quot;./lib/jquery/dist/jquery.js&quot;: &quot;sha256-6440qEDaqjKqrIVfk4x21neDBVsbef6XUR5dUCKBv/E=&quot;,
+    &quot;./lib/jquery/dist/jquery.min.js&quot;: &quot;sha256-eqaw4I9IoPldjffqieTL/h7z0ejA9zc/fyXt+05KMl4=&quot;,
+    &quot;./lib/jquery/dist/jquery.min.m9qm4tazc0.js&quot;: &quot;sha256-eqaw4I9IoPldjffqieTL/h7z0ejA9zc/fyXt+05KMl4=&quot;,
+    &quot;./lib/jquery/dist/jquery.slim.jjsuc0puko.js&quot;: &quot;sha256-AXgugf7kYNDl5ASR/8ZY13Id5HcDtTTmscOm4zwYn4E=&quot;,
+    &quot;./lib/jquery/dist/jquery.slim.js&quot;: &quot;sha256-AXgugf7kYNDl5ASR/8ZY13Id5HcDtTTmscOm4zwYn4E=&quot;,
+    &quot;./lib/jquery/dist/jquery.slim.min.9vr69e8ynj.js&quot;: &quot;sha256-a4xPRM7I0Iu95emrjGFRPWtNfn31f7PRjqVT5MIQMuc=&quot;,
+    &quot;./lib/jquery/dist/jquery.slim.min.js&quot;: &quot;sha256-a4xPRM7I0Iu95emrjGFRPWtNfn31f7PRjqVT5MIQMuc=&quot;
+  }
+}&lt;/script&gt;
+    &lt;link rel=&quot;stylesheet&quot; href=&quot;/lib/bootstrap/dist/css/bootstrap.min.43atpzeawx.css&quot; /&gt;
+    &lt;link rel=&quot;stylesheet&quot; href=&quot;/css/site.b9sayid5wm.css&quot; /&gt;
+    &lt;link rel=&quot;stylesheet&quot; href=&quot;/DiscussionBoard.kuwa81s7k2.styles.css&quot; /&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;header b-a0fysg4nnm&gt;
+    &lt;nav b-a0fysg4nnm class=&quot;navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3&quot;&gt;
+        &lt;div b-a0fysg4nnm class=&quot;container&quot;&gt;
+            &lt;a class=&quot;navbar-brand&quot; href=&quot;/&quot;&gt;DiscussionBoard&lt;/a&gt;
+            &lt;button b-a0fysg4nnm class=&quot;navbar-toggler&quot; type=&quot;button&quot; data-bs-toggle=&quot;collapse&quot; data-bs-target=&quot;.navbar-collapse&quot; aria-controls=&quot;navbarSupportedContent&quot;
+                    aria-expanded=&quot;false&quot; aria-label=&quot;Toggle navigation&quot;&gt;
+                &lt;span b-a0fysg4nnm class=&quot;navbar-toggler-icon&quot;&gt;&lt;/span&gt;
+            &lt;/button&gt;
+
+            &lt;div b-a0fysg4nnm class=&quot;navbar-collapse collapse d-sm-inline-flex justify-content-between&quot;&gt;
+                &lt;ul b-a0fysg4nnm class=&quot;navbar-nav flex-grow-1&quot;&gt;
+                    &lt;li b-a0fysg4nnm class=&quot;nav-item&quot;&gt;
+                        &lt;a class=&quot;nav-link text-dark&quot; href=&quot;/&quot;&gt;Home&lt;/a&gt;
+                    &lt;/li&gt;
+                    &lt;li b-a0fysg4nnm class=&quot;nav-item&quot;&gt;
+                        &lt;a class=&quot;nav-link text-dark&quot; href=&quot;/Privacy&quot;&gt;Privacy&lt;/a&gt;
+                    &lt;/li&gt;
+                    &lt;li b-a0fysg4nnm class=&quot;nav-item&quot;&gt;
+                        &lt;a class=&quot;nav-link text-dark&quot; href=&quot;/Forums&quot;&gt;Forums&lt;/a&gt;
+                    &lt;/li&gt;
+                &lt;/ul&gt;
+                
+&lt;ul class=&quot;navbar-nav&quot;&gt;
+        &lt;li class=&quot;nav-item&quot;&gt;
+            &lt;a class=&quot;nav-link text-dark&quot; href=&quot;/Identity/Account/Register&quot;&gt;Register&lt;/a&gt;
+        &lt;/li&gt;
+        &lt;li class=&quot;nav-item&quot;&gt;
+            &lt;a class=&quot;nav-link text-dark&quot; href=&quot;/Identity/Account/Login&quot;&gt;Login&lt;/a&gt;
+        &lt;/li&gt;
+&lt;/ul&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/nav&gt;
+&lt;/header&gt;
+&lt;div b-a0fysg4nnm class=&quot;container&quot;&gt;
+    &lt;main b-a0fysg4nnm role=&quot;main&quot; class=&quot;pb-3&quot;&gt;
+        
+&lt;h1&gt;Register&lt;/h1&gt;
+
+&lt;div class=&quot;row&quot;&gt;
+    &lt;div class=&quot;col-md-4&quot;&gt;
+        &lt;form id=&quot;registerForm&quot; method=&quot;post&quot; action=&quot;/Identity/Account/Register&quot;&gt;
+            &lt;h2&gt;Create a new account.&lt;/h2&gt;
+            &lt;hr /&gt;
+            
+            &lt;div class=&quot;form-floating mb-3&quot;&gt;
+                &lt;input class=&quot;form-control&quot; autocomplete=&quot;username&quot; aria-required=&quot;true&quot; placeholder=&quot;name@example.com&quot; type=&quot;email&quot; data-val=&quot;true&quot; data-val-email=&quot;The Email field is not a valid e-mail address.&quot; data-val-required=&quot;The Email field is required.&quot; id=&quot;Input_Email&quot; name=&quot;Input.Email&quot; value=&quot;&quot; /&gt;
+                &lt;label for=&quot;Input_Email&quot;&gt;Email&lt;/label&gt;
+                &lt;span class=&quot;text-danger field-validation-valid&quot; data-valmsg-for=&quot;Input.Email&quot; data-valmsg-replace=&quot;true&quot;&gt;&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;form-floating mb-3&quot;&gt;
+                &lt;input class=&quot;form-control&quot; autocomplete=&quot;new-password&quot; aria-required=&quot;true&quot; placeholder=&quot;password&quot; type=&quot;password&quot; data-val=&quot;true&quot; data-val-length=&quot;The Password must be at least 6 and at max 100 characters long.&quot; data-val-length-max=&quot;100&quot; data-val-length-min=&quot;6&quot; data-val-required=&quot;The Password field is required.&quot; id=&quot;Input_Password&quot; maxlength=&quot;100&quot; name=&quot;Input.Password&quot; /&gt;
+                &lt;label for=&quot;Input_Password&quot;&gt;Password&lt;/label&gt;
+                &lt;span class=&quot;text-danger field-validation-valid&quot; data-valmsg-for=&quot;Input.Password&quot; data-valmsg-replace=&quot;true&quot;&gt;&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;form-floating mb-3&quot;&gt;
+                &lt;input class=&quot;form-control&quot; autocomplete=&quot;new-password&quot; aria-required=&quot;true&quot; placeholder=&quot;password&quot; type=&quot;password&quot; data-val=&quot;true&quot; data-val-equalto=&quot;The password and confirmation password do not match.&quot; data-val-equalto-other=&quot;*.Password&quot; id=&quot;Input_ConfirmPassword&quot; name=&quot;Input.ConfirmPassword&quot; /&gt;
+                &lt;label for=&quot;Input_ConfirmPassword&quot;&gt;Confirm Password&lt;/label&gt;
+                &lt;span class=&quot;text-danger field-validation-valid&quot; data-valmsg-for=&quot;Input.ConfirmPassword&quot; data-valmsg-replace=&quot;true&quot;&gt;&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;form-floating mb-3&quot;&gt;
+                &lt;input class=&quot;form-control&quot; type=&quot;text&quot; data-val=&quot;true&quot; data-val-length=&quot;The field DisplayName must be a string with a minimum length of 2 and a maximum length of 60.&quot; data-val-length-max=&quot;60&quot; data-val-length-min=&quot;2&quot; data-val-required=&quot;The DisplayName field is required.&quot; id=&quot;Input_DisplayName&quot; maxlength=&quot;60&quot; name=&quot;Input.DisplayName&quot; value=&quot;&quot; /&gt;
+                &lt;label for=&quot;Input_DisplayName&quot;&gt;Display Name&lt;/label&gt;
+                &lt;span class=&quot;text-danger field-validation-valid&quot; data-valmsg-for=&quot;Input.DisplayName&quot; data-valmsg-replace=&quot;true&quot;&gt;&lt;/span&gt;
+            &lt;/div&gt;
+
+            &lt;div class=&quot;mb-3&quot;&gt;
+                &lt;label for=&quot;Input_AvatarId&quot;&gt;Choose an Avatar&lt;/label&gt;
+
+                    &lt;div class=&quot;form-check&quot;&gt;
+                        &lt;input type=&quot;radio&quot; value=&quot;default&quot; class=&quot;form-check-input&quot; data-val=&quot;true&quot; data-val-required=&quot;The AvatarId field is required.&quot; id=&quot;Input_AvatarId&quot; name=&quot;Input.AvatarId&quot; /&gt;
+
+                        &lt;label class=&quot;form-check-label&quot;&gt;
+                            &lt;img src=&quot;/images/avatars/default.svg&quot;
+                                 alt=&quot;Default&quot;
+                                 width=&quot;40&quot;
+                                 height=&quot;40&quot; /&gt;
+                            Default
+                        &lt;/label&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;form-check&quot;&gt;
+                        &lt;input type=&quot;radio&quot; value=&quot;astronaut&quot; class=&quot;form-check-input&quot; id=&quot;Input_AvatarId&quot; name=&quot;Input.AvatarId&quot; /&gt;
+
+                        &lt;label class=&quot;form-check-label&quot;&gt;
+                            &lt;img src=&quot;/images/avatars/astronaut.svg&quot;
+                                 alt=&quot;Astronaut&quot;
+                                 width=&quot;40&quot;
+                                 height=&quot;40&quot; /&gt;
+                            Astronaut
+                        &lt;/label&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;form-check&quot;&gt;
+                        &lt;input type=&quot;radio&quot; value=&quot;robot&quot; class=&quot;form-check-input&quot; id=&quot;Input_AvatarId&quot; name=&quot;Input.AvatarId&quot; /&gt;
+
+                        &lt;label class=&quot;form-check-label&quot;&gt;
+                            &lt;img src=&quot;/images/avatars/robot.svg&quot;
+                                 alt=&quot;Robot&quot;
+                                 width=&quot;40&quot;
+                                 height=&quot;40&quot; /&gt;
+                            Robot
+                        &lt;/label&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;form-check&quot;&gt;
+                        &lt;input type=&quot;radio&quot; value=&quot;fox&quot; class=&quot;form-check-input&quot; id=&quot;Input_AvatarId&quot; name=&quot;Input.AvatarId&quot; /&gt;
+
+                        &lt;label class=&quot;form-check-label&quot;&gt;
+                            &lt;img src=&quot;/images/avatars/fox.svg&quot;
+                                 alt=&quot;Fox&quot;
+                                 width=&quot;40&quot;
+                                 height=&quot;40&quot; /&gt;
+                            Fox
+                        &lt;/label&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;form-check&quot;&gt;
+                        &lt;input type=&quot;radio&quot; value=&quot;owl&quot; class=&quot;form-check-input&quot; id=&quot;Input_AvatarId&quot; name=&quot;Input.AvatarId&quot; /&gt;
+
+                        &lt;label class=&quot;form-check-label&quot;&gt;
+                            &lt;img src=&quot;/images/avatars/owl.svg&quot;
+                                 alt=&quot;Owl&quot;
+                                 width=&quot;40&quot;
+                                 height=&quot;40&quot; /&gt;
+                            Owl
+                        &lt;/label&gt;
+                    &lt;/div&gt;
+
+                &lt;span class=&quot;text-danger field-validation-valid&quot; data-valmsg-for=&quot;Input.AvatarId&quot; data-valmsg-replace=&quot;true&quot;&gt;&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;button id=&quot;registerSubmit&quot; type=&quot;submit&quot; class=&quot;w-100 btn btn-lg btn-primary&quot;&gt;Register&lt;/button&gt;
+        &lt;input name=&quot;__RequestVerificationToken&quot; type=&quot;hidden&quot; value=&quot;CfDJ8AANaIyEeNJIooCO-xlyW8gOBNHer-NIlOw3PHty2PSXj9aXkWOX37D-VD037CdgZT-mrTpryAzMKwYffWrB6q2yrftSfR-zIOWWej1mxAl0iqllbBzCuZcV7cSuNQBDhoe7Cies8PXAMGD2CFAaOI4&quot; /&gt;&lt;/form&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;col-md-6 col-md-offset-2&quot;&gt;
+        &lt;section&gt;
+            &lt;h3&gt;Use another service to register.&lt;/h3&gt;
+            &lt;hr /&gt;
+                    &lt;div&gt;
+                        &lt;p&gt;
+                            There are no external authentication services configured. See this &lt;a href=&quot;https://go.microsoft.com/fwlink/?LinkID=532715&quot;&gt;article
+                            about setting up this ASP.NET application to support logging in via external services&lt;/a&gt;.
+                        &lt;/p&gt;
+                    &lt;/div&gt;
+        &lt;/section&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+
+    &lt;/main&gt;
+&lt;/div&gt;
+
+&lt;footer b-a0fysg4nnm class=&quot;border-top footer text-muted&quot;&gt;
+    &lt;div b-a0fysg4nnm class=&quot;container&quot;&gt;
+        &amp;copy; 2026 - DiscussionBoard - &lt;a href=&quot;/Privacy&quot;&gt;Privacy&lt;/a&gt;
+    &lt;/div&gt;
+&lt;/footer&gt;
+
+&lt;script src=&quot;/lib/jquery/dist/jquery.min.m9qm4tazc0.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;/lib/bootstrap/dist/js/bootstrap.bundle.min.hd3gran6i8.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;/js/site.xtxxf3hu2r.js&quot;&gt;&lt;/script&gt;
+
+
+    &lt;script src=&quot;/lib/jquery-validation/dist/jquery.validate.min.gk0pw8i4co.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.48y08845bh.js&quot;&gt;&lt;/script&gt;
+
+
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>.AspNetCore.Antiforgery.VyLW6ORzMgk</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>.AspNetCore.Antiforgery.VyLW6ORzMgk</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>This is an informational alert rather than a vulnerability and so there is nothing to fix.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-0-confidence-1">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Informational</span>, <span>Confidence</span>=<span
+							class="confidence-level">Low</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://nginx</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-2">User Controllable HTML Element Attribute (Potential XSS)</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://nginx/Identity/Account/Login?ReturnUrl=%2FForums</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://top10.owasp.org/2025/A05_2025-Injection/">OWASP_2025_A05</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.github.io/www-project-top-ten/2017/A1_2017-Injection.html">OWASP_2017_A01</a></span> 
+				</li>
+				<li>
+					<span><a href="https://top10.owasp.org/2021/A03_2021-Injection/">OWASP_2021_A03</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/20.html">CWE-20</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>This check looks at user-supplied input in query string parameters and POST data to identify where certain HTML attribute values might be controlled. This provides hot-spot detection for XSS (cross-site scripting) that will require further review by a security analyst to determine exploitability.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:</p>
+
+<p>http://nginx/Identity/Account/Login?ReturnUrl=%2FForums</p>
+
+<p>appears to include user input in:</p>
+
+<p>a(n) [a] tag [href] attribute</p>
+
+<p>The user input found was:</p>
+
+<p>ReturnUrl=/Forums</p>
+
+<p>The user-controlled value was:</p>
+
+<p>/forums</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (283 bytes)</summary>
+				
+				<pre><code>GET http://nginx/Identity/Account/Login?ReturnUrl=%2FForums HTTP/1.1
+host: nginx
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+referer: http://nginx/Forums
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1039 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Server: nginx
+Date: Tue, 08 Dec 2026 19:03:16 GMT
+Content-Type: text/html; charset=utf-8
+Connection: keep-alive
+Cache-Control: no-cache,no-store
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Pragma: no-cache
+Set-Cookie: [REDACTED]
+Set-Cookie: [REDACTED]
+Set-Cookie: [REDACTED]
+Content-Security-Policy: default-src &#39;self&#39;; script-src &#39;self&#39; &#39;nonce-9cGgSvhXsI47bL7yjHaSDg==&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; font-src &#39;self&#39; data:; connect-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;; frame-ancestors &#39;self&#39;
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+content-length: 14018
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (14018 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;utf-8&quot;/&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;/&gt;
+    &lt;title&gt;Log in - DiscussionBoard&lt;/title&gt;
+    &lt;script nonce=&quot;9cGgSvhXsI47bL7yjHaSDg==&quot; type=&quot;importmap&quot;&gt;{
+  &quot;imports&quot;: {
+    &quot;./js/site.js&quot;: &quot;./js/site.xtxxf3hu2r.js&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.bundle.js&quot;: &quot;./lib/bootstrap/dist/js/bootstrap.bundle.4094rpi4f9.js&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.bundle.min.js&quot;: &quot;./lib/bootstrap/dist/js/bootstrap.bundle.min.hd3gran6i8.js&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.esm.js&quot;: &quot;./lib/bootstrap/dist/js/bootstrap.esm.ltid2c489k.js&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.esm.min.js&quot;: &quot;./lib/bootstrap/dist/js/bootstrap.esm.min.8vyfqsqgz1.js&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.min.js&quot;: &quot;./lib/bootstrap/dist/js/bootstrap.min.4d85u1mtcx.js&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.js&quot;: &quot;./lib/bootstrap/dist/js/bootstrap.u9q1upor1n.js&quot;,
+    &quot;./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js&quot;: &quot;./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.03hjc8e09r.js&quot;,
+    &quot;./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js&quot;: &quot;./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.48y08845bh.js&quot;,
+    &quot;./lib/jquery-validation/dist/additional-methods.js&quot;: &quot;./lib/jquery-validation/dist/additional-methods.83jwlth58m.js&quot;,
+    &quot;./lib/jquery-validation/dist/additional-methods.min.js&quot;: &quot;./lib/jquery-validation/dist/additional-methods.min.mrlpezrjn3.js&quot;,
+    &quot;./lib/jquery-validation/dist/jquery.validate.min.js&quot;: &quot;./lib/jquery-validation/dist/jquery.validate.min.gk0pw8i4co.js&quot;,
+    &quot;./lib/jquery-validation/dist/jquery.validate.js&quot;: &quot;./lib/jquery-validation/dist/jquery.validate.worgj0nhwm.js&quot;,
+    &quot;./lib/jquery/dist/jquery.js&quot;: &quot;./lib/jquery/dist/jquery.d6nrnj6jjx.js&quot;,
+    &quot;./lib/jquery/dist/jquery.min.js&quot;: &quot;./lib/jquery/dist/jquery.min.m9qm4tazc0.js&quot;,
+    &quot;./lib/jquery/dist/jquery.slim.js&quot;: &quot;./lib/jquery/dist/jquery.slim.jjsuc0puko.js&quot;,
+    &quot;./lib/jquery/dist/jquery.slim.min.js&quot;: &quot;./lib/jquery/dist/jquery.slim.min.9vr69e8ynj.js&quot;
+  },
+  &quot;integrity&quot;: {
+    &quot;./Identity/js/site.js&quot;: &quot;sha256-hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo=&quot;,
+    &quot;./Identity/lib/bootstrap/dist/js/bootstrap.bundle.js&quot;: &quot;sha256-mkoRoV24jV+rCPWcHDR5awPx8VuzzJKN0ibhxZ9/WaM=&quot;,
+    &quot;./Identity/lib/bootstrap/dist/js/bootstrap.bundle.min.js&quot;: &quot;sha256-CDOy6cOibCWEdsRiZuaHf8dSGGJRYuBGC+mjoJimHGw=&quot;,
+    &quot;./Identity/lib/bootstrap/dist/js/bootstrap.esm.js&quot;: &quot;sha256-exiXZNJDwucXfuje3CbXPbuS6+Ery3z9sP+pgmvh8nA=&quot;,
+    &quot;./Identity/lib/bootstrap/dist/js/bootstrap.esm.min.js&quot;: &quot;sha256-QZdFT1ZNdly4rmgUBtXmXFS9BU1FTa+sPe6h794sFRQ=&quot;,
+    &quot;./Identity/lib/bootstrap/dist/js/bootstrap.js&quot;: &quot;sha256-+UW802wgVfnjaSbdwyHLlU7AVplb0WToOlvN1CnzIac=&quot;,
+    &quot;./Identity/lib/bootstrap/dist/js/bootstrap.min.js&quot;: &quot;sha256-3gQJhtmj7YnV1fmtbVcnAV6eI4ws0Tr48bVZCThtCGQ=&quot;,
+    &quot;./Identity/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js&quot;: &quot;sha256-wJQaJ0XynBE2fq6CexXXhxKu7fstVmQc7V2MHNTo+WQ=&quot;,
+    &quot;./Identity/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js&quot;: &quot;sha256-YJa7W8EiQdQpkk93iGEjjnLSUWRpRJbSfzfURh1kxz4=&quot;,
+    &quot;./Identity/lib/jquery-validation/dist/additional-methods.js&quot;: &quot;sha256-XL6yOf4sfG2g15W8aB744T4ClbiDG4IMGl2mi0tbzu0=&quot;,
+    &quot;./Identity/lib/jquery-validation/dist/additional-methods.min.js&quot;: &quot;sha256-jhvKRxZo6eW/PyCe+4rjBLzqesJlE8rnyQGEjk8l2k8=&quot;,
+    &quot;./Identity/lib/jquery-validation/dist/jquery.validate.js&quot;: &quot;sha256-kRL82372ur5YrVTjFWp9muao9yeU8AoLiJxSb5ekmHg=&quot;,
+    &quot;./Identity/lib/jquery-validation/dist/jquery.validate.min.js&quot;: &quot;sha256-umbTaFxP31Fv6O1itpLS/3+v5fOAWDLOUzlmvOGaKV4=&quot;,
+    &quot;./Identity/lib/jquery/dist/jquery.js&quot;: &quot;sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=&quot;,
+    &quot;./Identity/lib/jquery/dist/jquery.min.js&quot;: &quot;sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=&quot;,
+    &quot;./Identity/lib/jquery/dist/jquery.slim.js&quot;: &quot;sha256-UgvvN8vBkgO0luPSUl2s8TIlOSYRoGFAX4jlCIm9Adc=&quot;,
+    &quot;./Identity/lib/jquery/dist/jquery.slim.min.js&quot;: &quot;sha256-kmHvs0B+OpCW5GVHUNjv9rOmY0IvSIRcf7zGUDTDQM8=&quot;,
+    &quot;./js/site.js&quot;: &quot;sha256-hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo=&quot;,
+    &quot;./js/site.xtxxf3hu2r.js&quot;: &quot;sha256-hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.bundle.4094rpi4f9.js&quot;: &quot;sha256-bNojyBU9M3Cv/K4YqdKkq4xeaAkchkkS7HXP7554z9Y=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.bundle.js&quot;: &quot;sha256-bNojyBU9M3Cv/K4YqdKkq4xeaAkchkkS7HXP7554z9Y=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.bundle.min.hd3gran6i8.js&quot;: &quot;sha256-6zfk2L8R3wCgRbZzpkEi7UYC2bc6fYGIgFfNeqyOWnQ=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.bundle.min.js&quot;: &quot;sha256-6zfk2L8R3wCgRbZzpkEi7UYC2bc6fYGIgFfNeqyOWnQ=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.esm.js&quot;: &quot;sha256-idJzCWndWIhl4ZZvXbuLRTe5wquRfykXbEiDpO7ZsFk=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.esm.ltid2c489k.js&quot;: &quot;sha256-idJzCWndWIhl4ZZvXbuLRTe5wquRfykXbEiDpO7ZsFk=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.esm.min.8vyfqsqgz1.js&quot;: &quot;sha256-REjSeieVKd00nAKwd6dv7MMhuVKvKctPmLI4iDRs/cc=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.esm.min.js&quot;: &quot;sha256-REjSeieVKd00nAKwd6dv7MMhuVKvKctPmLI4iDRs/cc=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.js&quot;: &quot;sha256-vqK8KwEVuWidx0Ddm5m5LyBriPDPl9TcjrKZQhkFSVA=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.min.4d85u1mtcx.js&quot;: &quot;sha256-aCTIqw9op0XQGYnNe1649V7fnihACD48OP3M8BP2xVM=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.min.js&quot;: &quot;sha256-aCTIqw9op0XQGYnNe1649V7fnihACD48OP3M8BP2xVM=&quot;,
+    &quot;./lib/bootstrap/dist/js/bootstrap.u9q1upor1n.js&quot;: &quot;sha256-vqK8KwEVuWidx0Ddm5m5LyBriPDPl9TcjrKZQhkFSVA=&quot;,
+    &quot;./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.03hjc8e09r.js&quot;: &quot;sha256-xJbBMLGhYbXlPrrrddrSVmduyF6KEtbxEsYxw7hYZV4=&quot;,
+    &quot;./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js&quot;: &quot;sha256-xJbBMLGhYbXlPrrrddrSVmduyF6KEtbxEsYxw7hYZV4=&quot;,
+    &quot;./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.48y08845bh.js&quot;: &quot;sha256-RFWFWIIPsjB4DucR4jqwxTWw13ZmtI+s6tVR2LJmZXk=&quot;,
+    &quot;./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js&quot;: &quot;sha256-RFWFWIIPsjB4DucR4jqwxTWw13ZmtI+s6tVR2LJmZXk=&quot;,
+    &quot;./lib/jquery-validation/dist/additional-methods.83jwlth58m.js&quot;: &quot;sha256-XL6yOf4sfG2g15W8aB744T4ClbiDG4IMGl2mi0tbzu0=&quot;,
+    &quot;./lib/jquery-validation/dist/additional-methods.js&quot;: &quot;sha256-XL6yOf4sfG2g15W8aB744T4ClbiDG4IMGl2mi0tbzu0=&quot;,
+    &quot;./lib/jquery-validation/dist/additional-methods.min.js&quot;: &quot;sha256-jhvKRxZo6eW/PyCe+4rjBLzqesJlE8rnyQGEjk8l2k8=&quot;,
+    &quot;./lib/jquery-validation/dist/additional-methods.min.mrlpezrjn3.js&quot;: &quot;sha256-jhvKRxZo6eW/PyCe+4rjBLzqesJlE8rnyQGEjk8l2k8=&quot;,
+    &quot;./lib/jquery-validation/dist/jquery.validate.js&quot;: &quot;sha256-0GxoUp3otVLneA5AAK6d6uUs64GFYYMOJ8VrHPs4xKA=&quot;,
+    &quot;./lib/jquery-validation/dist/jquery.validate.min.gk0pw8i4co.js&quot;: &quot;sha256-4NCwFlQ/wYiXS/TiueaKHFZND6AibX0E5NEBx9i3ar0=&quot;,
+    &quot;./lib/jquery-validation/dist/jquery.validate.min.js&quot;: &quot;sha256-4NCwFlQ/wYiXS/TiueaKHFZND6AibX0E5NEBx9i3ar0=&quot;,
+    &quot;./lib/jquery-validation/dist/jquery.validate.worgj0nhwm.js&quot;: &quot;sha256-0GxoUp3otVLneA5AAK6d6uUs64GFYYMOJ8VrHPs4xKA=&quot;,
+    &quot;./lib/jquery/dist/jquery.d6nrnj6jjx.js&quot;: &quot;sha256-6440qEDaqjKqrIVfk4x21neDBVsbef6XUR5dUCKBv/E=&quot;,
+    &quot;./lib/jquery/dist/jquery.js&quot;: &quot;sha256-6440qEDaqjKqrIVfk4x21neDBVsbef6XUR5dUCKBv/E=&quot;,
+    &quot;./lib/jquery/dist/jquery.min.js&quot;: &quot;sha256-eqaw4I9IoPldjffqieTL/h7z0ejA9zc/fyXt+05KMl4=&quot;,
+    &quot;./lib/jquery/dist/jquery.min.m9qm4tazc0.js&quot;: &quot;sha256-eqaw4I9IoPldjffqieTL/h7z0ejA9zc/fyXt+05KMl4=&quot;,
+    &quot;./lib/jquery/dist/jquery.slim.jjsuc0puko.js&quot;: &quot;sha256-AXgugf7kYNDl5ASR/8ZY13Id5HcDtTTmscOm4zwYn4E=&quot;,
+    &quot;./lib/jquery/dist/jquery.slim.js&quot;: &quot;sha256-AXgugf7kYNDl5ASR/8ZY13Id5HcDtTTmscOm4zwYn4E=&quot;,
+    &quot;./lib/jquery/dist/jquery.slim.min.9vr69e8ynj.js&quot;: &quot;sha256-a4xPRM7I0Iu95emrjGFRPWtNfn31f7PRjqVT5MIQMuc=&quot;,
+    &quot;./lib/jquery/dist/jquery.slim.min.js&quot;: &quot;sha256-a4xPRM7I0Iu95emrjGFRPWtNfn31f7PRjqVT5MIQMuc=&quot;
+  }
+}&lt;/script&gt;
+    &lt;link rel=&quot;stylesheet&quot; href=&quot;/lib/bootstrap/dist/css/bootstrap.min.43atpzeawx.css&quot; /&gt;
+    &lt;link rel=&quot;stylesheet&quot; href=&quot;/css/site.b9sayid5wm.css&quot; /&gt;
+    &lt;link rel=&quot;stylesheet&quot; href=&quot;/DiscussionBoard.kuwa81s7k2.styles.css&quot; /&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;header b-a0fysg4nnm&gt;
+    &lt;nav b-a0fysg4nnm class=&quot;navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3&quot;&gt;
+        &lt;div b-a0fysg4nnm class=&quot;container&quot;&gt;
+            &lt;a class=&quot;navbar-brand&quot; href=&quot;/&quot;&gt;DiscussionBoard&lt;/a&gt;
+            &lt;button b-a0fysg4nnm class=&quot;navbar-toggler&quot; type=&quot;button&quot; data-bs-toggle=&quot;collapse&quot; data-bs-target=&quot;.navbar-collapse&quot; aria-controls=&quot;navbarSupportedContent&quot;
+                    aria-expanded=&quot;false&quot; aria-label=&quot;Toggle navigation&quot;&gt;
+                &lt;span b-a0fysg4nnm class=&quot;navbar-toggler-icon&quot;&gt;&lt;/span&gt;
+            &lt;/button&gt;
+
+            &lt;div b-a0fysg4nnm class=&quot;navbar-collapse collapse d-sm-inline-flex justify-content-between&quot;&gt;
+                &lt;ul b-a0fysg4nnm class=&quot;navbar-nav flex-grow-1&quot;&gt;
+                    &lt;li b-a0fysg4nnm class=&quot;nav-item&quot;&gt;
+                        &lt;a class=&quot;nav-link text-dark&quot; href=&quot;/&quot;&gt;Home&lt;/a&gt;
+                    &lt;/li&gt;
+                    &lt;li b-a0fysg4nnm class=&quot;nav-item&quot;&gt;
+                        &lt;a class=&quot;nav-link text-dark&quot; href=&quot;/Privacy&quot;&gt;Privacy&lt;/a&gt;
+                    &lt;/li&gt;
+                    &lt;li b-a0fysg4nnm class=&quot;nav-item&quot;&gt;
+                        &lt;a class=&quot;nav-link text-dark&quot; href=&quot;/Forums&quot;&gt;Forums&lt;/a&gt;
+                    &lt;/li&gt;
+                &lt;/ul&gt;
+                
+&lt;ul class=&quot;navbar-nav&quot;&gt;
+        &lt;li class=&quot;nav-item&quot;&gt;
+            &lt;a class=&quot;nav-link text-dark&quot; href=&quot;/Identity/Account/Register&quot;&gt;Register&lt;/a&gt;
+        &lt;/li&gt;
+        &lt;li class=&quot;nav-item&quot;&gt;
+            &lt;a class=&quot;nav-link text-dark&quot; href=&quot;/Identity/Account/Login&quot;&gt;Login&lt;/a&gt;
+        &lt;/li&gt;
+&lt;/ul&gt;
+
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/nav&gt;
+&lt;/header&gt;
+&lt;div b-a0fysg4nnm class=&quot;container&quot;&gt;
+    &lt;main b-a0fysg4nnm role=&quot;main&quot; class=&quot;pb-3&quot;&gt;
+        
+
+&lt;h1&gt;Log in&lt;/h1&gt;
+&lt;div class=&quot;row&quot;&gt;
+    &lt;div class=&quot;col-lg-6&quot;&gt;
+        &lt;section&gt;
+            &lt;form id=&quot;account&quot; method=&quot;post&quot;&gt;
+                &lt;h2&gt;Use a local account to log in.&lt;/h2&gt;
+                &lt;hr /&gt;
+                
+                &lt;div class=&quot;form-floating mb-3&quot;&gt;
+                    &lt;input class=&quot;form-control&quot; autocomplete=&quot;username&quot; aria-required=&quot;true&quot; placeholder=&quot;name@example.com&quot; type=&quot;email&quot; data-val=&quot;true&quot; data-val-email=&quot;The Email field is not a valid e-mail address.&quot; data-val-required=&quot;The Email field is required.&quot; id=&quot;Input_Email&quot; name=&quot;Input.Email&quot; value=&quot;&quot; /&gt;
+                    &lt;label class=&quot;form-label&quot; for=&quot;Input_Email&quot;&gt;Email&lt;/label&gt;
+                    &lt;span class=&quot;text-danger field-validation-valid&quot; data-valmsg-for=&quot;Input.Email&quot; data-valmsg-replace=&quot;true&quot;&gt;&lt;/span&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;form-floating mb-3&quot;&gt;
+                    &lt;input class=&quot;form-control&quot; autocomplete=&quot;current-password&quot; aria-required=&quot;true&quot; placeholder=&quot;password&quot; type=&quot;password&quot; data-val=&quot;true&quot; data-val-required=&quot;The Password field is required.&quot; id=&quot;Input_Password&quot; name=&quot;Input.Password&quot; /&gt;
+                    &lt;label class=&quot;form-label&quot; for=&quot;Input_Password&quot;&gt;Password&lt;/label&gt;
+                    &lt;span class=&quot;text-danger field-validation-valid&quot; data-valmsg-for=&quot;Input.Password&quot; data-valmsg-replace=&quot;true&quot;&gt;&lt;/span&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;checkbox mb-3&quot;&gt;
+                    &lt;label class=&quot;form-label&quot; for=&quot;Input_RememberMe&quot;&gt;
+                        &lt;input class=&quot;form-check-input&quot; type=&quot;checkbox&quot; data-val=&quot;true&quot; data-val-required=&quot;The Remember me? field is required.&quot; id=&quot;Input_RememberMe&quot; name=&quot;Input.RememberMe&quot; value=&quot;true&quot; /&gt;
+                        Remember me?
+                    &lt;/label&gt;
+                &lt;/div&gt;
+                &lt;div&gt;
+                    &lt;button id=&quot;login-submit&quot; type=&quot;submit&quot; class=&quot;w-100 btn btn-lg btn-primary&quot;&gt;Log in&lt;/button&gt;
+                &lt;/div&gt;
+                &lt;div&gt;
+                    &lt;p&gt;
+                        &lt;a id=&quot;forgot-password&quot; href=&quot;/Identity/Account/ForgotPassword&quot;&gt;Forgot your password?&lt;/a&gt;
+                    &lt;/p&gt;
+                    &lt;p&gt;
+                        &lt;a href=&quot;/Identity/Account/Register?returnUrl=%2FForums&quot;&gt;Register as a new user&lt;/a&gt;
+                    &lt;/p&gt;
+                    &lt;p&gt;
+                        &lt;a id=&quot;resend-confirmation&quot; href=&quot;/Identity/Account/ResendEmailConfirmation&quot;&gt;Resend email confirmation&lt;/a&gt;
+                    &lt;/p&gt;
+                &lt;/div&gt;
+            &lt;input name=&quot;__RequestVerificationToken&quot; type=&quot;hidden&quot; value=&quot;CfDJ8AANaIyEeNJIooCO-xlyW8huomSJukEApv4T3tM4CbaMjaru7EbSeloOcBHr2KNLiXY7swUZYFtigs1h5OnjjrW9HsNN4R7jfRdbxAcETFfzpL-Ac089_L-xdyV44y2Vkpp_CEPMC1HF0HM6aLobLNU&quot; /&gt;&lt;input name=&quot;Input.RememberMe&quot; type=&quot;hidden&quot; value=&quot;false&quot; /&gt;&lt;/form&gt;
+        &lt;/section&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;col-lg-4 col-lg-offset-2&quot;&gt;
+        &lt;section&gt;
+            &lt;h3&gt;Use another service to log in.&lt;/h3&gt;
+            &lt;hr /&gt;
+                    &lt;div&gt;
+                        &lt;p&gt;
+                            There are no external authentication services configured. See this &lt;a href=&quot;https://go.microsoft.com/fwlink/?LinkID=532715&quot;&gt;article
+                            about setting up this ASP.NET application to support logging in via external services&lt;/a&gt;.
+                        &lt;/p&gt;
+                    &lt;/div&gt;
+        &lt;/section&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+
+    &lt;/main&gt;
+&lt;/div&gt;
+
+&lt;footer b-a0fysg4nnm class=&quot;border-top footer text-muted&quot;&gt;
+    &lt;div b-a0fysg4nnm class=&quot;container&quot;&gt;
+        &amp;copy; 2026 - DiscussionBoard - &lt;a href=&quot;/Privacy&quot;&gt;Privacy&lt;/a&gt;
+    &lt;/div&gt;
+&lt;/footer&gt;
+
+&lt;script src=&quot;/lib/jquery/dist/jquery.min.m9qm4tazc0.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;/lib/bootstrap/dist/js/bootstrap.bundle.min.hd3gran6i8.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;/js/site.xtxxf3hu2r.js&quot;&gt;&lt;/script&gt;
+
+
+    &lt;script src=&quot;/lib/jquery-validation/dist/jquery.validate.min.gk0pw8i4co.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.48y08845bh.js&quot;&gt;&lt;/script&gt;
+
+
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>ReturnUrl</code></pre></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Validate all input and sanitize output it before writing to any HTML attributes.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				  
+			</ol>
+		</section>
+
+		<section id="appendix" class="appendix">
+			<h2>Appendix</h2>
+
+			<section id="alert-types" class="alert-types">
+				<h3>Alert Types</h3>
+				<p class="alert-types-intro">This section contains additional information on the types of alerts in the report.</p>
+				<ol>
+					<li
+						id="alert-type-0">
+						<h4>Authentication Request Identified</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10111/">Authentication Request Identified</a>)
+									</span>   
+								</td>
+							</tr>
+							
+							
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/">https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-1">
+						<h4>Session Management Response Identified</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10112/">Session Management Response Identified</a>)
+									</span>   
+								</td>
+							</tr>
+							
+							
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/authentication-helper/session-mgmt-id/">https://www.zaproxy.org/docs/desktop/addons/authentication-helper/session-mgmt-id/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-2">
+						<h4>User Controllable HTML Element Attribute (Potential XSS)</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10031/">User Controllable HTML Element Attribute (Potential XSS)</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/20.html">20</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>20</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html">https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+				</ol>
+			</section>
+		</section>
+		 
+	</main>
+</body>
+</html>
+
+
+
