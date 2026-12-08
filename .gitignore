@@ -39,3 +39,6 @@ Thumbs.db
 
 # Docker environment variables and credentials
 .env
+
+# ZAP private certificate authority key
+/zap-reports/zap_root_ca.key
