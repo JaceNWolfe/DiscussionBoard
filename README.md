@@ -347,3 +347,113 @@ CHECK GITHUB
 **Pull when you begin. Commit while you work. Push before you leave.**
 
 
+---
+
+# Final Project
+
+## Selected Features
+
+### Feature A — Rich-Text Editing (Medium)
+
+- Added QuillJS for discussion and post creation and editing.
+- Supports bold, italic, lists and hyperlinks.
+- Added server-side HTML sanitization and input validation.
+- Preserves safe display of existing plain-text content.
+
+### Feature B — Soft Delete and Recycle Bin (Medium)
+
+- Discussions and posts can be deleted without permanently
+  removing them from the database.
+- Records when and by whom content was deleted.
+- Owners can restore their own content.
+- Administrators can restore all deleted content.
+- Deleted content is hidden from normal views and direct access.
+- Independently deleted posts remain deleted when their
+  parent discussion is restored.
+
+## Dependencies
+
+- QuillJS 2.0.3
+- HtmlSanitizer 11.0.88
+- Entity Framework Core
+- SQLite
+- Docker and Docker Compose
+- Nginx
+
+## Configuration
+
+The application uses SQLite for persistent data storage.
+Administrator credentials are configured through
+AdminAccount__Email and AdminAccount__Password.
+
+Sensitive configuration must remain outside source control.
+
+## Database Migrations
+
+Restore the local tools and project dependencies:
+
+```bash
+dotnet tool restore
+dotnet restore
+```
+
+EF Core migrations are included for rich-text support
+and soft deletion metadata.
+
+The containerized application applies migrations during startup.
+
+## Deployment
+
+Build and start the application:
+
+```bash
+docker compose up -d --build
+```
+
+Access the application at:
+
+http://localhost
+
+Stop the application:
+
+```bash
+docker compose down
+```
+
+The application runs as a non-root user behind Nginx.
+Named Docker volumes preserve application data when
+containers are recreated.
+
+Do not remove the named volumes unless intentionally
+resetting application data.
+
+## Testing
+
+Run the automated tests:
+
+```bash
+dotnet test
+```
+
+Final recorded results:
+
+- 196 tests passed.
+- 25 new tests for rich-text editing.
+- 17 new tests for soft deletion and restoration.
+
+## Security Assessment
+
+Betterleaks and OWASP ZAP were used to assess the project.
+Manual authorization and input-validation checks supplemented
+automated testing.
+
+Redacted ZAP reports are available in the zap-reports directory.
+
+## Known Limitations
+
+- ZAP identified a low-risk vulnerability in QuillJS.
+- Automated authenticated scan coverage was limited.
+- Betterleaks reported remaining historical findings.
+- Permanent deletion from the Recycle Bin is not implemented.
+
+
