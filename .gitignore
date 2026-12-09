@@ -42,3 +42,5 @@ Thumbs.db
 
 # ZAP private certificate authority key
 /zap-reports/zap_root_ca.key
+
+betterleaks-review.json

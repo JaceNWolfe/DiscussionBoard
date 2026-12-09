@@ -28,3 +28,5 @@
 **/values.dev.yaml
 LICENSE
 README.md
+
+**/zap_root_ca.key
