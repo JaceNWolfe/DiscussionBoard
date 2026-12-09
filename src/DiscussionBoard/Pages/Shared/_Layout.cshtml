@@ -6,8 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>@ViewData["Title"] - DiscussionBoard</title>
     @*docker differnt*@
-    <script type="importmap"  nonce="@Context.Items["CspNonce"]"></script>
+    <script type="importmap" nonce="@Context.Items["CspNonce"]"></script>
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="~/lib/quill/quill.snow.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true"/>
     <link rel="stylesheet" href="~/DiscussionBoard.styles.css" asp-append-version="true"/>
 </head>
@@ -78,6 +79,9 @@
 
 <script src="~/lib/jquery/dist/jquery.min.js"></script>
 <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="~/lib/quill/quill.js"></script>
+<script src="~/js/rich-text-editor.js"
+        asp-append-version="true"></script>
 <script src="~/js/site.js" asp-append-version="true"></script>
 
 @await RenderSectionAsync("Scripts", required: false)

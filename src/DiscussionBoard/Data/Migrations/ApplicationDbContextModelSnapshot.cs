@@ -113,6 +113,9 @@ namespace DiscussionBoard.Data.Migrations
                     b.Property<bool>("IsDeleted")
                         .HasColumnType("INTEGER");
 
+                    b.Property<bool>("IsRichText")
+                        .HasColumnType("INTEGER");
+
                     b.Property<string>("Title")
                         .IsRequired()
                         .HasMaxLength(200)
@@ -173,6 +176,9 @@ namespace DiscussionBoard.Data.Migrations
                         .HasColumnType("INTEGER");
 
                     b.Property<bool>("IsDeleted")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<bool>("IsRichText")
                         .HasColumnType("INTEGER");
 
                     b.Property<int?>("ParentPostId")

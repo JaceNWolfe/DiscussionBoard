@@ -52,6 +52,11 @@ public class Create : PageModel
         [Required]
         [MaxLength(10000)]
         public string Content { get; set; } = string.Empty;
+
+        /// <summary>
+        /// Indicates whether the submitted content uses rich-text formatting.
+        /// </summary>
+        public bool IsRichText { get; set; }
     }
 
     // Checks that the selected forum exists before showing the form.
@@ -90,6 +95,7 @@ public class Create : PageModel
         {
             Title = Input.Title,
             Content = Input.Content,
+            IsRichText = Input.IsRichText,
             ForumId = forum.Id,
             ApplicationUserId = userId,
             CreatedAt = DateTimeOffset.UtcNow
@@ -99,6 +105,11 @@ public class Create : PageModel
         {
             await _threadService.AddAsync(thread);
             return RedirectToPage("/Forums/Details", new { id = forum.Id });
+        }
+        catch (RichTextValidationException ex)
+        {
+            ModelState.AddModelError("Input.Content", ex.Message);
+            return Page();
         }
         catch (DbUpdateException)
         {

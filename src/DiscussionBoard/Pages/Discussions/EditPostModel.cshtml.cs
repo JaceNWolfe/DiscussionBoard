@@ -48,7 +48,8 @@ public class EditPostModel : PageModel
         Input = new DiscussionEditViewModel
         {
             Title = post.Title,
-            Content = post.Content
+            Content = post.Content,
+            IsRichText = post.IsRichText
         };
 
         return Page();
@@ -76,6 +77,7 @@ public class EditPostModel : PageModel
 
         post.Title = Input.Title;
         post.Content = Input.Content;
+        post.IsRichText = Input.IsRichText;
 
         try
         {
@@ -84,6 +86,11 @@ public class EditPostModel : PageModel
             return RedirectToPage(
                 "/Discussions/Details",
                 new { threadId = threadId });
+        }
+        catch (RichTextValidationException ex)
+        {
+            ModelState.AddModelError("Input.Content", ex.Message);
+            return Page();
         }
         catch (DbUpdateException)
         {

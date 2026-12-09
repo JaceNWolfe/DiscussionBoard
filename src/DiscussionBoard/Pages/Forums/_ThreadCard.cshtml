@@ -18,7 +18,16 @@
             </a>
         </h5>
 
-        <p class="card-text">@Model.Content</p>
+        @if (Model.IsRichText)
+        {
+            <div class="card-text rich-text-content">
+                @Html.Raw(Model.Content)
+            </div>
+        }
+        else
+        {
+            <p class="card-text">@Model.Content</p>
+        }
 
         <div class="d-flex align-items-center gap-2 mb-2">
             <img src="@avatarPath"

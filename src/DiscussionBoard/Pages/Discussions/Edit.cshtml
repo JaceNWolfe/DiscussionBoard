@@ -18,7 +18,8 @@
 
     <div class="mb-3">
         <label asp-for="Input.Content" class="form-label"></label>
-        <textarea asp-for="Input.Content" class="form-control" rows="6"></textarea>
+        <textarea asp-for="Input.Content" class="form-control rich-text-editor" rows="6"></textarea>
+        <input type="hidden" asp-for="Input.IsRichText" />
         <span asp-validation-for="Input.Content" class="text-danger"></span>
     </div>
 

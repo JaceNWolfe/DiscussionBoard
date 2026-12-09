@@ -20,5 +20,11 @@ namespace DiscussionBoard.Models
         public string ApplicationUserId { get; set; } = string.Empty;
 
         public ApplicationUser ApplicationUser { get; set; } = null!;
+
+        /// <summary>
+        /// Indicates whether the content contains sanitized HTML
+        /// instead of plain text.
+        /// </summary>
+        public bool IsRichText { get; set; } = false;
     }
 }

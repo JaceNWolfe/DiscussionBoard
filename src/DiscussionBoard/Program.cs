@@ -123,6 +123,10 @@ namespace DiscussionBoard
             builder.Services.AddScoped<PostService>();
             builder.Services.AddScoped<IUserProfileService, UserProfileService>();
 
+            // Register the service used to sanitize rich-text content.
+            builder.Services.AddScoped<IHtmlSanitizationService,
+                HtmlSanitizationService>();
+
             // Register the reusable owner-or-admin authorization handler.
             builder.Services.AddScoped<IAuthorizationHandler,
                 IsOwnerOrAdminHandler>();

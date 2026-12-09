@@ -22,7 +22,16 @@
         }
     </div>
 
-    <p>@Model.Thread.Content</p>
+    @if (Model.Thread.IsRichText)
+    {
+        <div class="rich-text-content">
+            @Html.Raw(Model.Thread.Content)
+        </div>
+    }
+    else
+    {
+        <p>@Model.Thread.Content</p>
+    }
 
     <small class="text-muted">
         @{
@@ -69,10 +78,12 @@
                        class="form-label">Your reply</label>
 
                 <textarea asp-for="Input.Content"
-                          class="form-control"
+                          class="form-control rich-text-editor"
                           rows="4"
                           required
                           maxlength="10000"></textarea>
+
+                <input type="hidden" asp-for="Input.IsRichText" />
 
                 <span asp-validation-for="Input.Content"
                       class="text-danger"></span>

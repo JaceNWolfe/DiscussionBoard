@@ -59,6 +59,11 @@ public class Details : PageModel
         [StringLength(10000)]
         public string Content { get; set; } = string.Empty;
 
+        /// <summary>
+        /// Indicates whether the reply uses rich-text formatting.
+        /// </summary>
+        public bool IsRichText { get; set; }
+
         public int? ParentPostId { get; set; }
     }
 
@@ -111,6 +116,7 @@ public class Details : PageModel
         {
             Title = "Reply",
             Content = Input.Content,
+            IsRichText = Input.IsRichText,
             DiscussionThreadId = threadId,
             ParentPostId = Input.ParentPostId,
             ApplicationUserId = userId,
@@ -120,6 +126,11 @@ public class Details : PageModel
         try
         {
             await _postService.AddAsync(post);
+        }
+        catch (RichTextValidationException ex)
+        {
+            ModelState.AddModelError("Input.Content", ex.Message);
+            return Page();
         }
         catch (DbUpdateException)
         {

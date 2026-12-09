@@ -10,7 +10,16 @@
             User, Model.Post);
     }
 
-    <p class="mb-1">@Model.Post.Content</p>
+    @if (Model.Post.IsRichText)
+     {
+         <div class="rich-text-content mb-1">
+             @Html.Raw(Model.Post.Content)
+         </div>
+     }
+     else
+     {
+         <p class="mb-1">@Model.Post.Content</p>
+     }
     @{
         var displayName = string.IsNullOrWhiteSpace(Model.Post.ApplicationUser?.DisplayName)
             ? "Unconfigured User"
@@ -46,7 +55,15 @@
             <form method="post" asp-page-handler="Reply" asp-route-threadId="@Model.Post.DiscussionThreadId" class="mt-2">
                 <input type="hidden" name="Input.ParentPostId" value="@Model.Post.Id"/>
                 <label for="reply-@Model.Post.Id">Your reply</label>
-                <textarea id="reply-@Model.Post.Id" name="Input.Content" class="form-control" required maxlength="10000"></textarea>
+                <textarea id="reply-@Model.Post.Id"
+                        name="Input.Content"
+                        class="form-control rich-text-editor"
+                        required
+                        maxlength="10000"></textarea>
+
+                <input type="hidden"
+                       name="Input.IsRichText"
+                       value="false" />
                 <button type="submit" class="btn btn-primary btn-sm mt-2">Post reply</button>
             </form>
         </details>

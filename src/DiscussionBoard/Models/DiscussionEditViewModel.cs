@@ -11,4 +11,9 @@ public class DiscussionEditViewModel
     [Required]
     [StringLength(10000, MinimumLength = 1)]
     public string Content { get; set; } = string.Empty;
+
+    /// <summary>
+    /// Indicates whether the content uses rich-text formatting.
+    /// </summary>
+    public bool IsRichText { get; set; }
 }

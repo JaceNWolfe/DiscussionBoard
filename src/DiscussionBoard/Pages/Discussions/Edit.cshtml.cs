@@ -52,7 +52,8 @@ public class ThreadEditModel : PageModel
         Input = new DiscussionEditViewModel
         {
             Title = thread.Title,
-            Content = thread.Content
+            Content = thread.Content,
+            IsRichText = thread.IsRichText
         };
 
         return Page();
@@ -82,6 +83,7 @@ public class ThreadEditModel : PageModel
 
         thread.Title = Input.Title;
         thread.Content = Input.Content;
+        thread.IsRichText = Input.IsRichText;
 
         try
         {
@@ -90,6 +92,11 @@ public class ThreadEditModel : PageModel
             return RedirectToPage(
                 "/Forums/Details",
                 new { id = thread.ForumId });
+        }
+        catch (RichTextValidationException ex)
+        {
+            ModelState.AddModelError("Input.Content", ex.Message);
+            return Page();
         }
         catch (DbUpdateException)
         {
