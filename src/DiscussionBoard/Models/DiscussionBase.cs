@@ -26,5 +26,15 @@ namespace DiscussionBoard.Models
         /// instead of plain text.
         /// </summary>
         public bool IsRichText { get; set; } = false;
+
+        /// <summary>
+        /// Records when the discussion or post was soft-deleted.
+        /// </summary>
+        public DateTimeOffset? DeletedAt { get; set; }
+
+        /// <summary>
+        /// Records the ID of the user who deleted the content.
+        /// </summary>
+        public string? DeletedByUserId { get; set; }
     }
 }

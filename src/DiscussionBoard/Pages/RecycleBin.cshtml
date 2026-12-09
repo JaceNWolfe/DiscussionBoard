@@ -1,0 +1,120 @@
+﻿@page
+@model DiscussionBoard.Pages.RecycleBinModel
+
+@{
+    ViewData["Title"] = "Recycle Bin";
+}
+
+<h1>Recycle Bin</h1>
+
+<p class="text-muted">
+    Restore previously deleted discussions and posts.
+</p>
+
+@if (TempData["SuccessMessage"] is string message)
+{
+    <div class="alert alert-success" role="status">
+        @message
+    </div>
+}
+
+<h2 class="mt-4">Deleted Discussions</h2>
+
+@if (Model.DeletedThreads.Count == 0)
+{
+    <p>No deleted discussions.</p>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table align-middle">
+            <thead>
+                <tr>
+                    <th scope="col">Title</th>
+                    <th scope="col">Forum</th>
+                    <th scope="col">Deleted At (UTC)</th>
+                    <th scope="col">Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var thread in Model.DeletedThreads)
+                {
+                    <tr>
+                        <td>@thread.Title</td>
+                        <td>@thread.Forum.Name</td>
+                        <td>
+                            @(thread.DeletedAt?.ToString("g") ?? "Unknown")
+                        </td>
+                        <td>
+                            <form method="post"
+                                  asp-page-handler="RestoreThread">
+                                <input type="hidden"
+                                       name="id"
+                                       value="@thread.Id" />
+
+                                <button type="submit"
+                                        class="btn btn-outline-success btn-sm"
+                                        aria-label="Restore discussion @thread.Title">
+                                    Restore
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+
+<h2 class="mt-4">Deleted Posts</h2>
+
+<p class="text-muted">
+    Restored posts remain hidden if their discussion
+    or a parent post is still deleted.
+</p>
+
+@if (Model.DeletedPosts.Count == 0)
+{
+    <p>No deleted posts.</p>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table align-middle">
+            <thead>
+                <tr>
+                    <th scope="col">Title</th>
+                    <th scope="col">Discussion ID</th>
+                    <th scope="col">Deleted At (UTC)</th>
+                    <th scope="col">Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var post in Model.DeletedPosts)
+                {
+                    <tr>
+                        <td>@post.Title</td>
+                        <td>@post.DiscussionThreadId</td>
+                        <td>
+                            @(post.DeletedAt?.ToString("g") ?? "Unknown")
+                        </td>
+                        <td>
+                            <form method="post"
+                                  asp-page-handler="RestorePost">
+                                <input type="hidden"
+                                       name="id"
+                                       value="@post.Id" />
+
+                                <button type="submit"
+                                        class="btn btn-outline-success btn-sm"
+                                        aria-label="Restore post @post.Id">
+                                    Restore
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}

@@ -14,11 +14,36 @@
 
         @if (Model.CanEditThread)
         {
-            <a asp-page="/Discussions/Edit"
-               asp-route-id="@Model.Thread.Id"
-               class="btn btn-outline-primary">
-                Edit Discussion
-            </a>
+            <div class="d-flex flex-wrap align-items-start gap-2">
+                <a asp-page="/Discussions/Edit"
+                   asp-route-id="@Model.Thread.Id"
+                   class="btn btn-outline-primary">
+                    Edit Discussion
+                </a>
+
+                <details>
+                    <summary class="btn btn-outline-danger">
+                        Delete Discussion
+                    </summary>
+
+                    <div class="border rounded p-3 mt-2">
+                        <p>
+                            Delete this discussion and hide all its replies?
+                            You can restore it from the Recycle Bin.
+                        </p>
+
+                        <form method="post"
+                              asp-page-handler="DeleteThread"
+                              asp-route-threadId="@Model.Thread.Id">
+
+                            <button type="submit"
+                                    class="btn btn-danger">
+                                Confirm Delete
+                            </button>
+                        </form>
+                    </div>
+                </details>
+            </div>
         }
     </div>
 

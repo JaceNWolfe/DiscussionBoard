@@ -22,18 +22,23 @@ public class Details : PageModel
     private readonly DiscussionThreadService _threadService;
     private readonly PostService _postService;
     private readonly IApplicationAuthorizationService _authorizationService;
+    private readonly IRecycleBinService _recycleBinService;
 
-    // Provides access to the database, discussion services, and authorization checks.
+    /// <summary>
+    /// Creates the discussion page model with its required services.
+    /// </summary>
     public Details(
         ApplicationDbContext context,
         DiscussionThreadService threadService,
         PostService postService,
-        IApplicationAuthorizationService authorizationService)
+        IApplicationAuthorizationService authorizationService,
+        IRecycleBinService recycleBinService)
     {
         _context = context;
         _threadService = threadService;
         _postService = postService;
         _authorizationService = authorizationService;
+        _recycleBinService = recycleBinService;
     }
 
     // Controls whether the Edit Discussion button is displayed.
@@ -90,16 +95,15 @@ public class Details : PageModel
 
         if (Input.ParentPostId.HasValue)
         {
-            bool parentExists = await _context.Posts.AnyAsync(p =>
-                p.Id == Input.ParentPostId.Value &&
-                p.DiscussionThreadId == threadId &&
-                !p.IsDeleted);
+            var parent = await _postService.GetAsync(
+                Input.ParentPostId.Value);
 
-            if (!parentExists)
+            if (parent == null ||
+                parent.DiscussionThreadId != threadId)
             {
                 ModelState.AddModelError(
                     nameof(Input.ParentPostId),
-                    "The selected post does not belong to this discussion.");
+                    "The selected post is unavailable or does not belong to this discussion.");
 
                 return Page();
             }
@@ -127,6 +131,10 @@ public class Details : PageModel
         {
             await _postService.AddAsync(post);
         }
+        catch (KeyNotFoundException)
+        {
+            return NotFound();
+        }
         catch (RichTextValidationException ex)
         {
             ModelState.AddModelError("Input.Content", ex.Message);
@@ -140,6 +148,55 @@ public class Details : PageModel
 
             return Page();
         }
+
+        return RedirectToPage(
+            "/Discussions/Details",
+            new { threadId });
+    }
+
+    /// <summary>
+    /// Soft-deletes a discussion when the current user is authorized.
+    /// </summary>
+    public async Task<IActionResult> OnPostDeleteThreadAsync(int threadId)
+    {
+        if (User.Identity?.IsAuthenticated != true)
+            return Challenge();
+
+        var thread = await _threadService.GetAsync(threadId);
+
+        if (thread == null)
+            return NotFound();
+
+        if (!await _authorizationService.CanEditAsync(User, thread))
+            return Forbid();
+
+        if (!await _recycleBinService.DeleteThreadAsync(threadId, User))
+            return NotFound();
+
+        return RedirectToPage(
+            "/Forums/Details",
+            new { id = thread.ForumId });
+    }
+
+    /// <summary>
+    /// Soft-deletes a visible post when the current user is authorized.
+    /// </summary>
+    public async Task<IActionResult> OnPostDeletePostAsync(
+        int threadId, int postId)
+    {
+        if (User.Identity?.IsAuthenticated != true)
+            return Challenge();
+
+        var post = await _postService.GetAsync(postId);
+
+        if (post == null || post.DiscussionThreadId != threadId)
+            return NotFound();
+
+        if (!await _authorizationService.CanEditAsync(User, post))
+            return Forbid();
+
+        if (!await _recycleBinService.DeletePostAsync(postId, User))
+            return NotFound();
 
         return RedirectToPage(
             "/Discussions/Details",

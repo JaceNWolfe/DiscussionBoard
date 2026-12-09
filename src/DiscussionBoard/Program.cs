@@ -123,6 +123,9 @@ namespace DiscussionBoard
             builder.Services.AddScoped<PostService>();
             builder.Services.AddScoped<IUserProfileService, UserProfileService>();
 
+            // Register the service to manage soft deletion and restoration of discussions and posts.
+            builder.Services.AddScoped<IRecycleBinService, RecycleBinService>();
+
             // Register the service used to sanitize rich-text content.
             builder.Services.AddScoped<IHtmlSanitizationService,
                 HtmlSanitizationService>();

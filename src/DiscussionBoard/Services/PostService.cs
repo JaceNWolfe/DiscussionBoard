@@ -54,15 +54,28 @@ namespace DiscussionBoard.Services
             _htmlSanitizationService = htmlSanitizationService;
         }
 
+        /// <summary>
+        /// Retrieves visible posts from an active discussion.
+        /// </summary>
         public async Task<List<Post>> GetForThreadAsync(int threadId)
         {
-            return await _context.Posts
+            var threadExists = await _context.DiscussionThreads
+                .AnyAsync(t => t.Id == threadId && !t.IsDeleted);
+
+            if (!threadExists)
+                return new List<Post>();
+
+            var posts = await _context.Posts
                 .AsNoTracking()
                 .Include(p => p.ApplicationUser)
-                .Where(p =>
-                    p.DiscussionThreadId == threadId &&
-                    !p.IsDeleted)
+                .Where(p => p.DiscussionThreadId == threadId)
                 .ToListAsync();
+
+            var lookup = posts.ToDictionary(p => p.Id);
+
+            return posts
+                .Where(p => PostVisibility.IsVisible(p, lookup))
+                .ToList();
         }
 
         /// <summary>
@@ -77,6 +90,27 @@ namespace DiscussionBoard.Services
         /// </exception>
         public async Task AddAsync(Post post)
         {
+            var threadExists = await _context.DiscussionThreads
+                .AnyAsync(t =>
+                    t.Id == post.DiscussionThreadId &&
+                    !t.IsDeleted);
+
+            if (!threadExists)
+            {
+                throw new KeyNotFoundException("Discussion not found.");
+            }
+
+            if (post.ParentPostId.HasValue)
+            {
+                var parent = await GetAsync(post.ParentPostId.Value);
+
+                if (parent == null ||
+                    parent.DiscussionThreadId != post.DiscussionThreadId)
+                {
+                    throw new KeyNotFoundException("Parent post not found.");
+                }
+            }
+
             if (post.IsRichText)
             {
                 post.Content =
@@ -105,11 +139,23 @@ namespace DiscussionBoard.Services
             }
         }
 
+        /// <summary>
+        /// Retrieves a post only when its discussion and ancestors
+        /// are visible.
+        /// </summary>
         public async Task<Post?> GetAsync(int id)
         {
-            return await _context.Posts
+            var post = await _context.Posts
                 .AsNoTracking()
                 .FirstOrDefaultAsync(p => p.Id == id && !p.IsDeleted);
+
+            if (post == null)
+                return null;
+
+            var visiblePosts = await GetForThreadAsync(
+                post.DiscussionThreadId);
+
+            return visiblePosts.FirstOrDefault(p => p.Id == id);
         }
 
         /// <summary>
@@ -129,6 +175,13 @@ namespace DiscussionBoard.Services
         {
             try
             {
+                var visiblePost = await GetAsync(post.Id);
+
+                if (visiblePost == null)
+                {
+                    throw new KeyNotFoundException("Post not found.");
+                }
+
                 var existingPost = await _context.Posts
                     .FirstOrDefaultAsync(p =>
                         p.Id == post.Id && !p.IsDeleted);

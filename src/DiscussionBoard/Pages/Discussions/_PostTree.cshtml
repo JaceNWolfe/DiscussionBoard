@@ -29,12 +29,39 @@
     }
     @if (canEdit)
     {
-        <a asp-page="/Discussions/EditPostModel"
-           asp-route-threadId="@Model.Post.DiscussionThreadId"
-           asp-route-postId="@Model.Post.Id"
-           class="btn btn-sm btn-outline-primary">
-            Edit Post
-        </a>
+        <div class="d-flex flex-wrap align-items-start gap-2">
+            <a asp-page="/Discussions/EditPostModel"
+               asp-route-threadId="@Model.Post.DiscussionThreadId"
+               asp-route-postId="@Model.Post.Id"
+               class="btn btn-sm btn-outline-primary">
+                Edit Post
+            </a>
+
+            <details>
+                <summary class="btn btn-sm btn-outline-danger">
+                    Delete Post
+                </summary>
+
+                <div class="border rounded p-3 mt-2">
+                    <p>
+                        Delete this post and hide its replies?
+                        You can restore it from the Recycle Bin.
+                    </p>
+
+                    <form method="post"
+                          asp-page="/Discussions/Details"
+                          asp-page-handler="DeletePost"
+                          asp-route-threadId="@Model.Post.DiscussionThreadId"
+                          asp-route-postId="@Model.Post.Id">
+
+                        <button type="submit"
+                                class="btn btn-sm btn-danger">
+                            Confirm Delete
+                        </button>
+                    </form>
+                </div>
+            </details>
+        </div>
     }
 
     <div class="d-flex align-items-center gap-2 mt-2">
